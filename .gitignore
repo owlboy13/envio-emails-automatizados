@@ -1,0 +1,29 @@
+# Diretorios
+/venv/
+/info_bronx/
+/info_jafhelog/
+/info_inova/
+/teste/
+/teste_img/
+/img
+.vscode
+
+# Arquivos
+concat.py
+dados_bronx.xlsx
+dados_jafhelog.xlsx
+desktop.ini 
+email.html
+enviar_recibos.py
+envio_marketing.py
+informações_franquias.txt
+para_enviar.xlsx
+promocional.xlsx
+recibo_alternativo.py
+teste.xlsx
+
+.gitinore
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
