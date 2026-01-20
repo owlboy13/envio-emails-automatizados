@@ -1,29 +1,72 @@
-# Diretorios
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ambientes virtuais
+venv/
+env/
+ENV/
+.venv
+
+# IDEs e Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema Operacional
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Arquivos de dados sensíveis (IMPORTANTE!)
+*.xlsx
+*.xls
+*.csv
+!template.xlsx  # Exceção: pode manter um template de exemplo
+
+# Templates HTML personalizados
+teste.html
+email.html
+*.html
+!template.html  # Exceção: pode manter um template de exemplo
+
+# Diretórios específicos do projeto
 /venv/
 /info_bronx/
 /info_jafhelog/
 /info_inova/
 /teste/
 /teste_img/
-/img
-.vscode
+/img/
 
-# Arquivos
+# Scripts Python específicos (desenvolvimento/teste)
 concat.py
-dados_bronx.xlsx
-dados_jafhelog.xlsx
-desktop.ini 
-email.html
 enviar_recibos.py
 envio_marketing.py
-informações_franquias.txt
-para_enviar.xlsx
-promocional.xlsx
 recibo_alternativo.py
-teste.xlsx
 
-.gitinore
-__pycache__/
-*.pyc
-*.pyo
-.DS_Store
+# Arquivos de texto com informações sensíveis
+informações_franquias.txt
+*.txt
+!README.txt
+!requirements.txt
+!LICENSE.txt
+
+# Logs
+*.log
+logs/
+
+# Distribuição / Empacotamento
+dist/
+build/
+*.egg-info/
